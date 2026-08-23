@@ -57,6 +57,39 @@ WSL ist dafür **nicht nötig**. Der einfachste Weg ist direkt unter Windows:
 
 Wenn `python` nicht gefunden wird, prüfe mit `python --version`, ob die Installation geklappt hat.
 
+## Schnellstart für Einsteiger (macOS)
+
+1. **Python installieren (falls nötig)**  
+   Prüfe zuerst:
+   ```bash
+   python3 --version
+   ```
+   Falls nicht vorhanden, installiere Python z. B. über [python.org](https://www.python.org/downloads/macos/).
+
+2. **Projektordner im Terminal öffnen**  
+   ```bash
+   cd /Pfad/zu/statipy
+   ```
+
+3. **Virtuelle Python-Umgebung anlegen (empfohlen)**  
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+
+4. **Benötigte Bibliothek installieren**  
+   ```bash
+   pip install matplotlib
+   ```
+
+5. **Spotify Data Package ZIP in den Projektordner legen**  
+   Die ZIP-Datei muss im selben Ordner liegen wie `main.py`.
+
+6. **Programm starten**  
+   ```bash
+   python3 main.py
+   ```
+
 ### Optional: WSL statt Windows-Konsole
 
 Wenn du lieber in Linux arbeitest, kannst du alternativ WSL verwenden.  
