@@ -21,3 +21,48 @@ name is a mashup of "Statistics for Spotify in Python"
 I will gradually add features... whenever I feel like it... could take years... or centuries...  
 
 for now, run `main.py` to well... run it!  
+
+## Schnellstart für Einsteiger (Windows + WSL)
+
+Wenn du noch nie mit Python gearbeitet hast, kannst du es so Schritt für Schritt starten:
+
+1. **WSL installieren (falls noch nicht vorhanden)**  
+   Öffne **PowerShell als Administrator** und führe aus:
+   ```powershell
+   wsl --install
+   ```
+   Starte den PC neu und öffne danach Ubuntu (WSL).
+
+2. **Python in WSL installieren**  
+   In Ubuntu:
+   ```bash
+   sudo apt update
+   sudo apt install -y python3 python3-pip python3-venv
+   ```
+
+3. **Projektordner öffnen**  
+   Wechsle in den Ordner mit diesem Repo:
+   ```bash
+   cd /home/<dein-user>/.../statipy
+   ```
+
+4. **Virtuelle Python-Umgebung anlegen (empfohlen)**  
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+
+5. **Benötigte Bibliothek installieren**  
+   ```bash
+   pip install matplotlib
+   ```
+
+6. **Spotify Data Package ZIP in den Projektordner legen**  
+   Die ZIP-Datei muss im selben Ordner liegen wie `main.py`.
+
+7. **Programm starten**  
+   ```bash
+   python3 main.py
+   ```
+
+Wenn `python3` nicht gefunden wird, prüfe mit `python3 --version`, ob die Installation geklappt hat.
